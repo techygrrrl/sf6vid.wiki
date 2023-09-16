@@ -1,0 +1,1 @@
+Built by me for my [Twitch streams (techygrrrl)](https://www.twitch.tv/techygrrrl) with ffmpeg-related help from [TheIdOfAlan](https://www.twitch.tv/theidofalan) and [Kodder](https://www.twitch.tv/kodder).

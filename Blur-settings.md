@@ -12,14 +12,6 @@ The blur settings can be configured to use one of the following options:
 
 <img width="1392" alt="screenshot-pixelize" src="https://github.com/techygrrrl/sf6vid/assets/88961088/6ede648f-2009-446d-a220-7a63a24c6c6a">
 
-
-### Quality concerns with the new pixelize filter on Ubuntu
-
-The different blur types have been tested on macOS, Windows and Ubuntu WSL on Windows. In ffmpeg 6 on WSL, the quality of the new ffmpeg 6+ pixelize filter causes the whole video to be slightly pixelized (this appears to be a bug), while on macOS and Windows, only the censored areas are pixelized (as expected).
-
-For this reason, it's recommended to use sf6vid on either macOS or Windows when using the default configuration, otherwise use the `--box-blur` filter to use the original box blur effect.
-
-
 ## Box blur
 
 <img width="1392" alt="screenshot-boxblur" src="https://github.com/techygrrrl/sf6vid/assets/88961088/61490f22-59be-473a-83cc-4e20ace410ef">

@@ -17,6 +17,23 @@ If you use Go and would like to install it with `go install` you can do the foll
     go install github.com/techygrrrl/sf6vid@latest
 
 
+
+## Updating
+
+### Manual installs
+
+If you installed manually, see the uninstallation directions below to uninstall first before re-installing.
+
+
+### Installs using `go install`
+
+If you installed with `go install`, you can run a similar command with the specific version number to bypass the cache:
+
+    go install github.com/techygrrrl/sf6vid@0.1.2
+
+Or learn about how to use the cache with the command `go help cache`.
+
+
 ### Uninstalling
 
 Just remove the binary from wherever you installed it.

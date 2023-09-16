@@ -7,8 +7,6 @@ The blur settings can be configured to use one of the following options:
 | pixelize  | (default)    | Pixelize is a new ffmpeg 6+ filter and is the default. It provides better censoring and looks cooler with the blocky look.                                                                                              |
 | box blur  | `--box-blur` | Box blur is an existing filter. Use this if you are using a version of ffmpeg older than 6. Optionally adjust the `--blur 6` value to a higher number to increase blur, or a lower number if there is an unknown error. |
 
-In the screenshot below, box blur (original, more version support) is the top one, and pixelize (new, default) is the bottom one.
-
 
 ## Pixelize (default)
 

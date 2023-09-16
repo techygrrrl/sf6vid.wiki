@@ -4,14 +4,7 @@
 
 #### Operating System
 
-**sf6vid** was tested on and works on Windows, macOS and Ubuntu, with some quality and user experience issues experienced on Ubuntu running in Windows Subsystem for Linux (WSL). 
-
-
-##### Issues in Ubuntu running in Windows Subsystem for Linux (WSL)
-
-Installing ffmpeg 6+ on Ubuntu running in Windows Subsystem for Linux (WSL) can be tedious. Users may need to download the binaries manually and install them since (currently), the latest version available through `apt-get` is 4, not 6. The default filter `pixelize` is supported only in 6+ so an extra flag will need to be provided when using an ffmpeg version before 6.
-
-You can read more about the quality issues and how to configure the blur on the [Blur Settings](https://github.com/techygrrrl/sf6vid/wiki/Blur-settings) page.
+**sf6vid** was tested on and works on Windows, macOS and Ubuntu. 
 
 
 #### ffmpeg
@@ -22,7 +15,7 @@ The easiest ways to get `ffmpeg`:
 
 - **macOS**: install with [homebrew](https://brew.sh/): `brew install ffmpeg`
 - **Windows**: install with [winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/#install-winget): `winget install ffmpeg`
-- **Ubuntu**: install with the OS package manager or [download a binary](https://github.com/BtbN/FFmpeg-Builds/releases) and install it manually
+- **Ubuntu**: install with the OS package manager or [download a binary](https://johnvansickle.com/ffmpeg/) and install it manually
 
 
 ### Install manually

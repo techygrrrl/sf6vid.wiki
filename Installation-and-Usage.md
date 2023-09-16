@@ -93,7 +93,8 @@ Usage:
   sf6vid censor [flags]
 
 Flags:
-  -b, --blur int        Custom blur value (default 6)
+      --blur int        Custom blur value for when the box blur is used (requires --box-blur flag otherwise this value will be ignored) (default 6)
+      --box-blur        Use the box blur filter instead of the new pixelize filter (pixelize requires ffmpeg 6+)
   -h, --help            help for censor
   -i, --input string    Path to input file
       --open            Open the file after running this command

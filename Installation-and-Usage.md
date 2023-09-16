@@ -69,8 +69,14 @@ You can also delete the binary directly from the Go path:
 
 ## Usage
 
-See the commands below (they're the same as in the app when you run `sf6vid --help` and `sf6vid censor --help`. I've also made a [video demonstrating how to use the tool](https://www.youtube.com/watch?v=81e67BZdpec).
+### Video
 
+I've made a [video demonstrating how to use the tool](https://www.youtube.com/watch?v=81e67BZdpec).
+
+
+### Commands
+
+See the commands below (they're the same as in the app when you run `sf6vid --help` and `sf6vid censor --help`. 
 
 ```text
 Usage:

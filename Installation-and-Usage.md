@@ -69,45 +69,6 @@ You can also delete the binary directly from the Go path:
 
 ## Usage
 
-### Video
-
 I've made a [video demonstrating how to use the tool](https://www.youtube.com/watch?v=81e67BZdpec).
 
-
-### Commands
-
-See the commands below (they're the same as in the app when you run `sf6vid --help` and `sf6vid censor --help`. 
-
-```text
-Usage:
-  sf6vid [command]
-
-Available Commands:
-  censor      Censor the player information in a video
-  help        Help about any command
-
-Flags:
-  -h, --help   help for sf6vid
-
-Use "sf6vid [command] --help" for more information about a command.
-```
-
-### censor
-
-```text
-Censor either the player 1 or player 2 identifying information in the video.
-If the output path already exists, it will be replaced.
-
-Usage:
-  sf6vid censor [flags]
-
-Flags:
-      --blur int        Custom blur value for when the box blur is used (requires --box-blur flag otherwise this value will be ignored) (default 6)
-      --box-blur        Use the box blur filter instead of the new pixelize filter (pixelize requires ffmpeg 6+)
-  -h, --help            help for censor
-  -i, --input string    Path to input file
-      --open            Open the file after running this command
-  -o, --output string   Path to output file
-      --p1              Censor player 1 side
-      --p2              Censor player 2 side
-```
+See the generated command docs [here](https://github.com/techygrrrl/sf6vid/blob/main/USAGE.md) (they're the same as in the app when you run `--help` for each available command.

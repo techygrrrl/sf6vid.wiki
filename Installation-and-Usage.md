@@ -47,7 +47,7 @@ If you installed manually, see the uninstallation directions below to uninstall 
 
 If you installed with `go install`, you can run a command with the specific version number to update to that specific version and bypass the `@latest` cache:
 
-    go install github.com/techygrrrl/sf6vid@0.2.1
+    go install github.com/techygrrrl/sf6vid@0.4.0
 
 Or learn about how to use the cache with the command `go help cache`.
 
